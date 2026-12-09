@@ -16,7 +16,7 @@ Also interested in cybersecurity, including defensive and offensive concepts, OP
 ### 💣 About Me
 
 - Im ready to learn **new technologies** & **new concepts**
-- Im currently interested in **Cybersecurity**
+- Currently interested in **Cybersecurity**
 - How to reach me: **[contact me](https://matuco19.com/links)** | **[matrix](https://matrix.to/#/@matuco19:matrix.org)** | **contact.matuco19@proton.me** (if you spam i will find you and your family (!!!))
 
 ### 🪄 General Developer Roadmap:

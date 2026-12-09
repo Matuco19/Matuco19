@@ -1,4 +1,4 @@
-### Hi there 👋, I'm Matuco19!
+### Hi there 👋, Matuco19 here!
 
 <!-- be nice -->
 	
@@ -9,15 +9,15 @@
 [![wakatime](https://wakatime.com/badge/user/b9e360ea-9fbd-4493-b337-e47fc9736978.svg?style=flat-square&color=blue)](https://wakatime.com/@b9e360ea-9fbd-4493-b337-e47fc9736978)
 -->
 
-Hey! Im a passionate developer with a strong interest in technology and coding (currently mostly low-level coding), always exploring new technologies and continuously improve skills.  
+Just a developer with a strong interest in technology and coding (currently mostly low-level coding), always exploring new technologies and continuously improve skills.  
 Backend programming has always been a main focus, but with a solid knowledge in frontend as well. 
 Also interested in cybersecurity, including defensive and offensive concepts, OPSEC & InfoSec best practices, context engineering for AI systems, and building and managing homelab environments to experiment infrastructure, networking, automation, and security tools. 
 
 ### 💣 About Me
 
-- [🌱] I'm ready to learn **new technologies** & **new concepts**
-- [💡] I'm currently interested in **Cybersecurity**
-- [📫] How to reach me: **[contact me](https://matuco19.com/links)** | **[matrix](https://matrix.to/#/@matuco19:matrix.org)** | **contact.matuco19@proton.me** (if you spam i will find you and your family (!!!))
+- Im ready to learn **new technologies** & **new concepts**
+- Im currently interested in **Cybersecurity**
+- How to reach me: **[contact me](https://matuco19.com/links)** | **[matrix](https://matrix.to/#/@matuco19:matrix.org)** | **contact.matuco19@proton.me** (if you spam i will find you and your family (!!!))
 
 ### 🪄 General Developer Roadmap:
 
@@ -40,7 +40,7 @@ Also interested in cybersecurity, including defensive and offensive concepts, OP
 
 [![stats-alt-1](https://streak-stats.demolab.com?user=Matuco19&theme=transparent)](https://github.com/Matuco19)
 
-<!-- this provider has issues, so i will just disable it for now
+<!-- these providers has issues, so i will just disable these for now
 [![stats-1](https://github-readme-stats.vercel.app/api?username=Matuco19&theme=transparent&show_icons=true&hide_border=true&count_private=true)](https://github.com/Matuco19)
 
 [![stats-2](https://github-readme-stats.vercel.app/api/top-langs/?username=Matuco19&theme=transparent&show_icons=true&hide_border=true&layout=compact)](https://github.com/Matuco19)
@@ -85,4 +85,4 @@ If you enjoy my projects and would like to support their development, you can ma
 85hL5hPZzfWcLJg5kqakhsfUnMZQAeZRgJCXTHALtpizR6wrWBAsdQM6NnwQ6uPyZAaen8hJKUWw6MywthXGjwTn5CnDoVd
 ```
 
-Thank you for your support! ❤️
+Thank you for your support!

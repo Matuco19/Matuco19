@@ -62,15 +62,15 @@ Also interested in cybersecurity, including defensive and offensive concepts, OP
 
 ### 💫 My Best Open-Source Project
 
-[![Commify](https://github-readme-stats.vercel.app/api/pin?username=Matuco19\&repo=Commify\&theme=transparent)](https://github.com/Matuco19/Commify) 
+- **[Commify](https://github.com/Matuco19/Commify)**: You Should Commit Yourself. Commify is a CLI tool that generates meaningful, structured commit messages for Git repositories using AI
+- **[MUA-API](https://github.com/Matuco19/MUA-API)**: MUA API (Matuco19 Utility API) is a multi-purpose API developed in Node.js
+- **[MOR-AI](https://github.com/Matuco19/overengineered-rounding)**: MOR AI (formely Matuco19's Overengineered Rounding AI) is a PyTorch implementation that solves the complex problem of... rounding floating-point numbers ¯\(ツ)/¯
 
-[![MUA-API](https://github-readme-stats.vercel.app/api/pin?username=Matuco19\&repo=MUA-API\&theme=transparent)](https://github.com/Matuco19/MUA-API) 
+### 🌠 Open-Source Projects i Actively Contribute
 
-[![MOR-AI](https://github-readme-stats.vercel.app/api/pin?username=Matuco19\&repo=overengineered-rounding\&theme=transparent)](https://github.com/Matuco19/overengineered-rounding) 
+- **[Slynx Language](https://github.com/Slynx-Language/slynx)**: Slynx is an experimental programming language project for user interfaces and in the long run, general programming
 
-[![rust-calculator](https://github-readme-stats.vercel.app/api/pin?username=Matuco19\&repo=rust-calculator\&theme=transparent)](https://github.com/Matuco19/rust-calculator) 
 
-[![Github-Roaster](https://github-readme-stats.vercel.app/api/pin?username=Matuco19\&repo=Github-Roaster\&theme=transparent)](https://github.com/Matuco19/Github-Roaster) 
 
 ### 🪪 Random Quote
 

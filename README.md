@@ -62,9 +62,9 @@ Also interested in cybersecurity, including defensive and offensive concepts, OP
 
 ### 💫 My Best Open-Source Project
 
-- **[Commify](https://github.com/Matuco19/Commify)**: You Should Commit Yourself. Commify is a CLI tool that generates meaningful, structured commit messages for Git repositories using AI
+- **[Commify](https://github.com/Matuco19/Commify)**: You Should Commit Yourself. Commify is a CLI tool that generates structured commit messages for Git repositories using LLM
 - **[MUA-API](https://github.com/Matuco19/MUA-API)**: MUA API (Matuco19 Utility API) is a multi-purpose API developed in Node.js
-- **[MOR-AI](https://github.com/Matuco19/overengineered-rounding)**: MOR AI (formely Matuco19's Overengineered Rounding AI) is a PyTorch implementation that solves the complex problem of... rounding floating-point numbers ¯\(ツ)/¯
+- **[MOR-AI](https://github.com/Matuco19/overengineered-rounding)**: MOR AI is a PyTorch implementation that solves the complex problem of... rounding floating-point numbers ¯\(ツ)/¯
 
 ### 🌠 Open-Source Projects i Actively Contribute
 

@@ -60,7 +60,7 @@ Also interested in cybersecurity, including defensive and offensive concepts, OP
 		
 </details>
 
-### 💫 My Best Open-Source Project
+### 💫 My Best Open-Source Projects
 
 - **[Commify](https://github.com/Matuco19/Commify)**: You Should Commit Yourself. Commify is a CLI tool that generates structured commit messages for Git repositories using LLM
 - **[MUA-API](https://github.com/Matuco19/MUA-API)**: MUA API (Matuco19 Utility API) is a multi-purpose API developed in Node.js
